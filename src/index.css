@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-height: 100vh;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: var(--app-height);
+  width: 100vw;
+  background-color: #0a0a0a;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+.iphone-15-pro {
+  width: 393px;
+  height: 852px;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 50px rgba(0,0,0,0.5);
+  border: 1px solid #333;
+}
+
+@media (max-width: 393px) {
+  .iphone-15-pro {
+    width: 100vw;
+    height: 100vh;
+    border: none;
+  }
+}
